@@ -3,27 +3,33 @@
 #  (Research supervision is in _data/supervision.yml.)
 # ------------------------------------------------------------------
 
-# Courses currently taught. Optional `materials:` = link to the course
-# resources (e.g. a file in /files/teaching/ or an external page).
+# Courses currently taught. Optional: program (+ program_url), topic, and
+# `materials:` = link to the course resources (e.g. /files/teaching/...).
 courses:
   - level: M2
-    name: Connected Assistance Systems
-    topic: Virtual Reality and digital twins
-  - level: M2
     name: Embedded Systems
+    program: Master in Industrial Engineering, Industry 4.0 track
+    program_url: https://master-genie-industriel.univ-lille.fr
     topic: Embedded system design
   - level: M2
-    name: Field Networks
-    topic: Network protocols for embedded systems
+    name: Fieldbus Networks
+    program: Master ASE, SMaRT track (Autonomous Systems, Machines and Fieldbus Networks)
+    program_url: https://master-ase.univ-lille.fr
+    topic: Communication protocols for embedded and industrial systems
   - level: M1
     name: Industrial Interfaces
+    program: Master in Industrial Engineering, Industry 4.0 track
+    program_url: https://master-genie-industriel.univ-lille.fr
     topic: GUI design and HCI fundamentals
   - level: M1
-    name: Microcontrollers
-    topic: Microcontroller architecture and assembly
-  - level: L3
-    name: Industrial Computing
-    topic: Computer architecture, Arduino projects
+    name: Real-Time Microcontrollers
+    program: Master in Automatic Control and Electrical Systems (ASE)
+    program_url: https://master-ase.univ-lille.fr
+    topic: Microcontroller architecture, low-level and real-time programming
+  - level: M1
+    name: Software Engineering
+    program: Master in Automatic Control and Electrical Systems (ASE)
+    program_url: https://master-ase.univ-lille.fr
 
 programs:
   - date: From 2027
@@ -49,7 +55,7 @@ schools:
 # ------------------------------------------------------------------
 resources: []
 #  - title: Introduction to Virtual Reality
-#    course: Connected Assistance Systems
+#    course: Embedded Systems
 #    level: M2
 #    year: 2026–2027
 #    text: Lecture slides and lab instructions (Unity).

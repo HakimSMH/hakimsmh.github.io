@@ -6,7 +6,7 @@ description: Courses, curriculum development and course materials by Hakim Si-Mo
 {% assign t = site.data.teaching %}
 <header class="page-head">
     <h1>Teaching</h1>
-    <p class="lead">I teach in the EEA department (Electronics, Electrical Engineering and Automatic Control) of the Faculty of Science and Technology (FST) at the University of Lille: around 200 hours a year, from undergraduate to Master's level, on interaction, immersive technologies and embedded systems. I am also involved in building neurotechnology curricula, in Lille and at the European level within NeurotechEU.</p>
+    <p class="lead">I teach in the EEA department (Electronics, Electrical Engineering and Automatic Control) of the Faculty of Science and Technology (FST) at the University of Lille: around 200 hours a year, mainly at Master's level, on embedded systems, industrial computing and human-machine interfaces. I am also involved in building neurotechnology curricula, in Lille and at the European level within NeurotechEU.</p>
 </header>
 
 <section class="block">
@@ -19,7 +19,7 @@ description: Courses, curriculum development and course materials by Hakim Si-Mo
     <table class="course-table">
         <thead><tr><th>Level</th><th>Course</th></tr></thead>
         <tbody>
-            {% for c in t.courses %}<tr><td>{{ c.level }}</td><td>{{ c.name }}{% if c.materials %} <a class="course-link" href="{{ c.materials | relative_url }}">Materials →</a>{% endif %}<div class="desc">{{ c.topic }}</div></td></tr>{% endfor %}
+            {% for c in t.courses %}<tr><td>{{ c.level }}</td><td>{{ c.name }}{% if c.materials %} <a class="course-link" href="{{ c.materials | relative_url }}">Materials →</a>{% endif %}{% if c.topic %}<div class="desc">{{ c.topic }}</div>{% endif %}{% if c.program %}<div class="desc program">{% if c.program_url %}<a href="{{ c.program_url }}" target="_blank" rel="noopener">{{ c.program }}</a>{% else %}{{ c.program }}{% endif %}</div>{% endif %}</td></tr>{% endfor %}
         </tbody>
     </table>
 </section>

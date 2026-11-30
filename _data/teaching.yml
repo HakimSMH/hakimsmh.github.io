@@ -7,6 +7,11 @@
 # `materials:` = link to the course resources (e.g. /files/teaching/...).
 courses:
   - level: M2
+    name: Connected Assistance Systems
+    program: Master in Industrial Engineering, Industry 4.0 track
+    program_url: https://master-genie-industriel.univ-lille.fr
+    topic: Virtual Reality and digital twins
+  - level: M2
     name: Embedded Systems
     program: Master in Industrial Engineering, Industry 4.0 track
     program_url: https://master-genie-industriel.univ-lille.fr

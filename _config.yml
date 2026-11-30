@@ -80,6 +80,10 @@ affiliations:
     height: 42
 
 markdown: kramdown
+
+# Generates /sitemap.xml for search engines (supported by GitHub Pages)
+plugins:
+  - jekyll-sitemap
 exclude:
   - README.md
   - EDITING.md
